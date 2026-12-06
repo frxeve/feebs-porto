@@ -1,5 +1,6 @@
 import TokenCard from './TokenCard';
 import { EMAIL, LINKEDIN_URL, INSTAGRAM_URL } from '../data/constants';
+import feebsPhoto from '../assets/feebs-hero.png';
 
 export default function Hero({ onCopyEmail, onGlowChange }) {
   return (
@@ -65,8 +66,16 @@ export default function Hero({ onCopyEmail, onGlowChange }) {
         </div>
 
         {/* Right Interactive UI Visual Card */}
-        <div className="lg:col-span-5">
-          <TokenCard onGlowChange={onGlowChange} />
+        <div className="lg:col-span-5 relative flex justify-center lg:justify-end">
+          {/* Ambient Neon Glow */}
+          <div className="absolute inset-0 m-auto w-72 h-72 sm:w-80 sm:h-80 rounded-full bg-gradient-to-tr from-cyberPink/25 via-transparent to-electricCyan/25 blur-3xl pointer-events-none" />
+          
+          <img
+            src={feebsPhoto}
+            alt="Febriana"
+            className="relative z-10 w-full max-w-[360px] sm:max-w-[420px] object-contain drop-shadow-[0_12px_32px_rgba(255,42,133,0.22)] [mask-image:linear-gradient(to_bottom,black_80%,transparent_100%)]"
+          />
+          {/* <TokenCard onGlowChange={onGlowChange} /> */}
         </div>
       </div>
     </section>
