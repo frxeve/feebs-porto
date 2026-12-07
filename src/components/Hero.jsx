@@ -1,12 +1,14 @@
-import TokenCard from './TokenCard';
-import { EMAIL, LINKEDIN_URL, INSTAGRAM_URL } from '../data/constants';
-import feebsPhoto from '../assets/feebs-hero.png';
+import TokenCard from "./TokenCard";
+import { EMAIL, LINKEDIN_URL, INSTAGRAM_URL } from "../data/constants";
+import feebsPhoto from "../assets/feebs-hero.png";
 
 export default function Hero({ onCopyEmail, onGlowChange }) {
   return (
-    <section id="about" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-20 lg:pt-20 lg:pb-28">
+    <section
+      id="about"
+      className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-20 lg:pt-20 lg:pb-28"
+    >
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-
         {/* Left Content Column */}
         <div className="lg:col-span-7 space-y-6">
           {/* Status Pill */}
@@ -16,7 +18,9 @@ export default function Hero({ onCopyEmail, onGlowChange }) {
               <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-electricCyan"></span>
             </span>
             <span className="text-xs font-mono text-slateText">
-              Available for Creative Collaborations <span className="text-white/30 mx-1">•</span> <span className="text-crispWhite font-medium">Jakarta, ID</span>
+              Available for Creative Collaborations{" "}
+              <span className="text-white/30 mx-1">•</span>{" "}
+              <span className="text-crispWhite font-medium">Jakarta, ID</span>
             </span>
           </div>
 
@@ -32,16 +36,35 @@ export default function Hero({ onCopyEmail, onGlowChange }) {
 
           {/* Subheadline */}
           <p className="text-base sm:text-lg text-slateText max-w-2xl leading-relaxed">
-            Bridging expressive visual craft with scalable engineering. Currently building enterprise web portals and crafting clean, <span className="text-electricCyan font-mono text-sm">8-pt grid</span> design systems with <span className="text-crispWhite font-medium">Vue 3, React, Next.js, and Figma</span>.
+            Crafting intuitive{" "}
+            <span className="text-electricCyan font-mono text-sm">
+              UI/UX mockups
+            </span>{" "}
+            for mobile and web apps, and slicing designs into responsive,
+            production-ready web interfaces using{" "}
+            <span className="text-crispWhite font-medium">
+              Vue 3, React, Next.js, and Figma
+            </span>
+            .
           </p>
+          
+          {/* <p className="text-base sm:text-lg text-slateText max-w-2xl leading-relaxed">
+            Bridging expressive visual craft with scalable engineering. Currently building enterprise web portals and crafting clean, <span className="text-electricCyan font-mono text-sm">8-pt grid</span> design systems with <span className="text-crispWhite font-medium">Vue 3, React, Next.js, and Figma</span>.
+          </p> */}
 
           {/* Primary & Secondary CTAs */}
           <div className="flex flex-wrap items-center gap-4 pt-2">
-            <a href="#projects" className="px-6 py-3.5 rounded-2xl font-semibold text-sm text-white btn-cyber-pink inline-flex items-center gap-2.5">
+            <a
+              href="#projects"
+              className="px-6 py-3.5 rounded-2xl font-semibold text-sm text-white btn-cyber-pink inline-flex items-center gap-2.5"
+            >
               <span>Explore Projects</span>
               <i className="fa-solid fa-arrow-right text-xs"></i>
             </a>
-            <a href="#experience" className="px-6 py-3.5 rounded-2xl font-semibold text-sm btn-electric-cyan inline-flex items-center gap-2.5">
+            <a
+              href="#experience"
+              className="px-6 py-3.5 rounded-2xl font-semibold text-sm btn-electric-cyan inline-flex items-center gap-2.5"
+            >
               <i className="fa-solid fa-briefcase text-xs"></i>
               <span>View Experience</span>
             </a>
@@ -49,16 +72,33 @@ export default function Hero({ onCopyEmail, onGlowChange }) {
 
           {/* Social Quick Links */}
           <div className="pt-4 flex flex-wrap items-center gap-4 text-sm text-slateText">
-            <span className="text-xs font-mono uppercase tracking-wider text-white/40">Connect:</span>
-            <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-surface/80 border border-white/10 hover:border-electricCyan hover:text-electricCyan transition-all">
+            <span className="text-xs font-mono uppercase tracking-wider text-white/40">
+              Connect:
+            </span>
+            <a
+              href={LINKEDIN_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-surface/80 border border-white/10 hover:border-electricCyan hover:text-electricCyan transition-all"
+            >
               <i className="fa-brands fa-linkedin text-electricCyan"></i>
-              <span className="text-xs font-medium">linkedin.com/in/febrianaa</span>
+              <span className="text-xs font-medium">
+                linkedin.com/in/febrianaa
+              </span>
             </a>
-            <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-surface/80 border border-white/10 hover:border-cyberPink hover:text-cyberPink transition-all">
+            <a
+              href={INSTAGRAM_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-surface/80 border border-white/10 hover:border-cyberPink hover:text-cyberPink transition-all"
+            >
               <i className="fa-brands fa-instagram text-cyberPink"></i>
               <span className="text-xs font-medium">@feebspectrum.gallery</span>
             </a>
-            <button onClick={onCopyEmail} className="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-surface/80 border border-white/10 hover:border-white/30 hover:text-white transition-all cursor-pointer">
+            <button
+              onClick={onCopyEmail}
+              className="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-surface/80 border border-white/10 hover:border-white/30 hover:text-white transition-all cursor-pointer"
+            >
               <i className="fa-regular fa-envelope text-slateText"></i>
               <span className="text-xs font-mono">{EMAIL}</span>
             </button>
@@ -69,7 +109,7 @@ export default function Hero({ onCopyEmail, onGlowChange }) {
         <div className="lg:col-span-5 relative flex justify-center lg:justify-end">
           {/* Ambient Neon Glow */}
           <div className="absolute inset-0 m-auto w-72 h-72 sm:w-80 sm:h-80 rounded-full bg-gradient-to-tr from-cyberPink/25 via-transparent to-electricCyan/25 blur-3xl pointer-events-none" />
-          
+
           <img
             src={feebsPhoto}
             alt="Febriana"
